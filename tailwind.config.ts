@@ -19,6 +19,9 @@ export default {
     },
     extend: {
       colors: {
+        navy: '#1e3a8a',
+        lightnavy: '#3b82f6',
+        ocean: '#0ea5e9',
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

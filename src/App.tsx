@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import MaterialsPage from "./pages/Materials";
 import PracticePage from "./pages/practice/Index";
 import EngineeringWatchPage from "./pages/practice/EngineeringWatch";
+import AuxiliaryMachineryPage from "./pages/practice/AuxiliaryMachinery";
 import AssessmentPage from "./pages/Assessment";
 import NotFound from "./pages/NotFound";
 import { Layout } from "./components/Layout";
@@ -27,6 +28,7 @@ const App = () => (
             <Route path="/materi/engineering-watch" element={<EngineeringWatchMaterialPage />} />
             <Route path="/latihan" element={<PracticePage />} />
             <Route path="/latihan/engineering-watch" element={<EngineeringWatchPage />} />
+            <Route path="/latihan/auxiliary-machinery" element={<AuxiliaryMachineryPage />} />
             <Route path="/asesmen" element={<AssessmentPage />} />
           </Route>
           <Route path="*" element={<NotFound />} />

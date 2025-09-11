@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 const practices = [
     { id: "engineering-watch", title: "Latihan 1 - Engineering Watch", details: "20 Soal • 30 Menit", description: "Soal latihan tentang pemeliharaan jaga mesin yang aman", color: "blue", available: true },
     { id: "pumping-systems", title: "Latihan 2 - Pumping Systems", details: "25 Soal • 35 Menit", description: "Soal tentang operasi sistem pompa bahan bakar dan pelumas", color: "blue" },
-    { id: "auxiliary-machinery", title: "Latihan 3 - Auxiliary Machinery", details: "30 Soal • 40 Menit", description: "Soal tentang operasi mesin bantu dan peralatan terkait", color: "blue" },
+    { id: "auxiliary-machinery", title: "Latihan 3 - Auxiliary Machinery", details: "30 Soal • 40 Menit", description: "Soal tentang operasi mesin bantu dan peralatan terkait", color: "blue", available: true },
     { id: "main-propulsion", title: "Latihan 4 - Main Propulsion", details: "35 Soal • 45 Menit", description: "Soal tentang operasi mesin penggerak utama (MPU)", color: "blue" },
     { id: "english-communication", title: "Latihan 5 - English Communication", details: "25 Soal • 30 Menit", description: "Soal bahasa Inggris lisan dan tulisan untuk pelaut", color: "blue" },
     { id: "communication-systems", title: "Latihan 6 - Communication Systems", details: "20 Soal • 25 Menit", description: "Soal tentang penggunaan sistem komunikasi internal", color: "blue" },

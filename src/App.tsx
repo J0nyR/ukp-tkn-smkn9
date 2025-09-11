@@ -10,6 +10,7 @@ import EngineeringWatchPage from "./pages/practice/EngineeringWatch";
 import AssessmentPage from "./pages/Assessment";
 import NotFound from "./pages/NotFound";
 import { Layout } from "./components/Layout";
+import EngineeringWatchMaterialPage from "./pages/materials/EngineeringWatchMaterial";
 
 const queryClient = new QueryClient();
 
@@ -23,6 +24,7 @@ const App = () => (
           <Route element={<Layout />}>
             <Route path="/" element={<Index />} />
             <Route path="/materi" element={<MaterialsPage />} />
+            <Route path="/materi/engineering-watch" element={<EngineeringWatchMaterialPage />} />
             <Route path="/latihan" element={<PracticePage />} />
             <Route path="/latihan/engineering-watch" element={<EngineeringWatchPage />} />
             <Route path="/asesmen" element={<AssessmentPage />} />

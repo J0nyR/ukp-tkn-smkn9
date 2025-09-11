@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Link } from 'react-router-dom';
 
 const EngineeringWatchMaterialPage = () => {
   const [activeSection, setActiveSection] = useState('overview');
@@ -44,7 +43,7 @@ const EngineeringWatchMaterialPage = () => {
       </Card>
 
       {/* Navigation */}
-      <div className="sticky top-0 z-50 border-b border-gray-200 bg-white/90 backdrop-blur-sm mb-8">
+      <div className="sticky top-20 z-40 border-b border-gray-200 bg-white/90 backdrop-blur-sm mb-8">
         <div className="max-w-7xl mx-auto px-0 py-4">
           <div className="flex flex-wrap gap-2">
             <Button

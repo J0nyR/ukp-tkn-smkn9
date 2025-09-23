@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 const materials = [
     { id: "engineering-watch", title: "Function 1 - Engineering Watch", subtitle: "ATT IV", description: "Maintain a safe engineering watch - Pemeliharaan jaga mesin yang aman", color: "blue", available: true },
     { id: "pumping-systems", title: "Function 1 - Pumping Systems", subtitle: "ATT IV", description: "Operate fuel, lubrication, ballast and other pumping systems", color: "blue" },
-    { id: "auxiliary-machinery", title: "Function 1 - Auxiliary Machinery", subtitle: "ATT IV", description: "Operate main and auxiliary machinery (MESIN BANTU)", color: "blue" },
+    { id: "auxiliary-machinery", title: "Function 1 - Auxiliary Machinery", subtitle: "ATT IV", description: "Operate main and auxiliary machinery (MESIN BANTU)", color: "blue", available: true },
     { id: "main-propulsion", title: "Function 1 - Main Propulsion", subtitle: "ATT IV", description: "Operate main and auxiliary machinery (MPU)", color: "blue" },
     { id: "english-communication", title: "Function 1 - English Communication", subtitle: "ATT IV", description: "Use English in written and oral form", color: "blue" },
     { id: "communication-systems", title: "Function 1 - Communication Systems", subtitle: "ATT IV", description: "Use internal communication systems", color: "blue" },
